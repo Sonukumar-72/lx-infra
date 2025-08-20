@@ -1,0 +1,15 @@
+# Ignore environment variables
+.env
+
+# Ignore docker volumes
+*/var/lib/mysql
+
+# Ignore logs
+*.log
+
+# Ignore node_modules
+node_modules/
+
+# Ignore build files
+dist/
+build/
